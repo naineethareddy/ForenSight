@@ -1,0 +1,12 @@
+/build/
+/dist/
+/nbproject/private/
+/*.jar
+/*.psd
+/*.class
+aws-java-sdk-*.jar
+forensight.jar
+*.psd
+credentials
+*.key
+*.pem
